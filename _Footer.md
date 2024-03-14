@@ -1,1 +1,1 @@
-# ZanyZounds Wiki by Funtasmo! [A music icon!](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT17Q_nZ9e3JJnaZrEpboMSO7Z5PcJWjpgv8McspiUTgQ&s)
+# ZanyZounds Wiki! _Funtasmo_ 
