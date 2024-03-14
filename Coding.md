@@ -1,0 +1,5 @@
+# How to code in ZanyZounds!
+ZanyZounds may be text coding, but it isn't hard... The owner is also making a SUPER easy way to generate ZanyZounds code, just using block coding! This will take a long time to release, but will still work, promised by Funtasmo. This wiki can show you what the letters in ZanyZounds code mean. The letter `z = [NaN, NaN, NaN, NaN]` are the melody numbers for the song. The letter `t = [NOISE]` is the "transmission of the sound" to have a sound wave type that is a bit noise, a sine, and more. The letter `v = ["Hello!"]` is a text-to-speech saying for lyrics of the song. Finally, the letter `s = [�A>2PX]` is the sound base to make a type of drum-like sound.
+
+# About the block coding site for ZanyZounds!
+Funtasmo is working on a website to block code ZanyZounds! This is a work in progress, so if you view the repository and go on the website, it's still being worked on... This is exactly like [EduBlocks](https://app.edublocks.org), so it might still have ZanyZound code text ON the blocks... So maybe if you can understand ZanyZounds a little bit now?
